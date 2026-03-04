@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo 全流程示例</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <h1>待办清单</h1>
+        <p>零基础 AI 开发全流程示例</p>
+      </header>
+
+      <section class="input-panel">
+        <label for="todo-input" class="sr-only">待办内容</label>
+        <input id="todo-input" type="text" placeholder="例如：买牛奶" maxlength="120" />
+        <button id="add-btn" type="button">添加</button>
+      </section>
+
+      <p id="message" class="message" aria-live="polite"></p>
+
+      <section class="list-panel">
+        <ul id="todo-list" class="todo-list"></ul>
+      </section>
+    </main>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
